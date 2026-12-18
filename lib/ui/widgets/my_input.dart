@@ -52,15 +52,13 @@ class MyInputField extends StatelessWidget {
                   decoration: InputDecoration(
                       hintText: hint,
                       hintStyle: textStyle.copyWith(color: Colors.grey.shade700),
-                      focusedBorder: UnderlineInputBorder(
+                      focusedBorder: const UnderlineInputBorder(
                         borderSide: BorderSide(
-                          color: context.theme.backgroundColor,
                           width: 0,
                         ),
                       ),
-                      enabledBorder: UnderlineInputBorder(
+                      enabledBorder: const UnderlineInputBorder(
                         borderSide: BorderSide(
-                          color: context.theme.backgroundColor,
                           width: 0,
                         ),
                       )),
